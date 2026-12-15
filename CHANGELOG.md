@@ -6,6 +6,16 @@
 
 ## Español
 
+### 1.0.2 · 15 de diciembre de 2026
+
+**Novedades**
+
+- **Nueva ventana de Configuración:** secciones Apariencia, Editor y Escritura; las paletas se eligen con tarjetas que muestran sus colores, y cada ayuda tiene su interruptor con una explicación.
+- **Inicio más ancho:** la lista de proyectos usa más la pantalla, con columnas para dónde está cada proyecto y cuándo se editó.
+- **Ícono de configuración nuevo.**
+
+[Descargar 1.0.2](https://github.com/printf-scarlettqrow/texseract-releases/releases/tag/v1.0.2)
+
 ### 1.0.1 · 15 de diciembre de 2026
 
 **Novedades**
@@ -30,6 +40,16 @@ Primera versión: editor con PDF al lado, errores en español, trabajo en grupo 
 ---
 
 ## English
+
+### 1.0.2 · December 15, 2026
+
+**New**
+
+- **New Settings window:** Appearance, Editor and Writing sections; palettes are picked from cards that show their colors, and each writing aid has a switch with a short explanation.
+- **Wider home screen:** the project list uses more of the window, with columns for where each project lives and when it was edited.
+- **New settings icon.**
+
+[Download 1.0.2](https://github.com/printf-scarlettqrow/texseract-releases/releases/tag/v1.0.2)
 
 ### 1.0.1 · December 15, 2026
 

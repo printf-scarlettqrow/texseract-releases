@@ -6,6 +6,21 @@
 
 ## Español
 
+### 1.0.3 · 16 de diciembre de 2026
+
+**Novedades**
+
+- **Editor de tablas:** una cuadrícula tipo planilla. Puedes pegar una tabla copiada de Excel, Numbers o Google Sheets, y con el cursor dentro de una tabla existente la abres para editarla.
+- **Convertir de LuaLaTeX a XeLaTeX:** cuando un documento está hecho para LuaLaTeX, un botón quita las opciones y paquetes que solo funcionan ahí e indica las líneas de código Lua que hay que reescribir.
+- Con muchos errores, el resumen sugiere empezar por el primero.
+
+**Arreglos**
+
+- El interruptor "Compilar al escribir" ya no se monta sobre "Registros" (error de la 1.0.2).
+- Doble clic en el PDF vuelve a llevarte al texto en más casos, y en la vista "solo PDF" muestra el editor.
+
+[Descargar 1.0.3](https://github.com/printf-scarlettqrow/texseract-releases/releases/tag/v1.0.3)
+
 ### 1.0.2 · 15 de diciembre de 2026
 
 **Novedades**
@@ -40,6 +55,21 @@ Primera versión: editor con PDF al lado, errores en español, trabajo en grupo 
 ---
 
 ## English
+
+### 1.0.3 · December 16, 2026
+
+**New**
+
+- **Table editor:** a spreadsheet-like grid. Paste a table copied from Excel, Numbers or Google Sheets, or put the cursor inside an existing table to edit it.
+- **Convert from LuaLaTeX to XeLaTeX:** for documents made for LuaLaTeX, one button removes LuaLaTeX-only options and packages and points out the Lua code to rewrite.
+- With many errors, the summary suggests fixing the first one.
+
+**Fixes**
+
+- The "Compile as you type" switch no longer overlaps the Logs button (1.0.2 bug).
+- Double-clicking the PDF jumps to the source in more cases, and shows the editor in PDF-only view.
+
+[Download 1.0.3](https://github.com/printf-scarlettqrow/texseract-releases/releases/tag/v1.0.3)
 
 ### 1.0.2 · December 15, 2026
 

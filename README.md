@@ -27,7 +27,7 @@ Baja la última versión desde [Releases](https://github.com/printf-scarlettqrow
 
 ### Instalar
 
-**Mac:** abre el `.dmg` y arrastra TeXseract a **Aplicaciones**. La primera vez, haz clic derecho sobre la app y elige **Abrir**.
+**Mac:** abre el `.dmg` y arrastra TeXseract a **Aplicaciones**. La primera vez, ábrela y luego ve a **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**. Paso a paso: [ayuda para instalar](https://texseract.vercel.app/install.html).
 
 **Windows:** descomprime el `.zip` y abre `TeXseract.exe`. Si aparece «Windows protegió su PC», elige **Más información** y luego **Ejecutar de todas formas**.
 
@@ -70,7 +70,7 @@ Get the latest version from [Releases](https://github.com/printf-scarlettqrow/te
 
 ### Install
 
-**Mac:** open the `.dmg` and drag TeXseract to **Applications**. The first time, right-click the app and choose **Open**.
+**Mac:** open the `.dmg` and drag TeXseract to **Applications**. The first time, open it, then go to **System Settings → Privacy & Security → Open Anyway**. Step by step: [install help](https://texseract.vercel.app/install.html).
 
 **Windows:** unzip the `.zip` and open `TeXseract.exe`. If "Windows protected your PC" shows up, choose **More info** and then **Run anyway**.
 

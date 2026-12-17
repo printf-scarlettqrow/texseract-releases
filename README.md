@@ -22,6 +22,7 @@ Baja la última versión desde [Releases](https://github.com/printf-scarlettqrow
 | Sistema | Archivo |
 |---|---|
 | macOS con chip Apple (M1 o más nuevo) | `TeXseract-<versión>-arm64.dmg` |
+| macOS con chip Intel | `TeXseract-<versión>-x64.dmg` (desde la 1.0.4) |
 | Windows 10 u 11 (64 bits) | `TeXseract-<versión>-win.zip` |
 
 ### Instalar
@@ -31,6 +32,13 @@ Baja la última versión desde [Releases](https://github.com/printf-scarlettqrow
 **Windows:** descomprime el `.zip` y abre `TeXseract.exe`. Si aparece «Windows protegió su PC», elige **Más información** y luego **Ejecutar de todas formas**.
 
 Las advertencias salen porque la app todavía no está firmada, y solo aparecen la primera vez.
+
+### Antes de empezar
+
+- **No necesitas instalar LaTeX.** TeXseract trae su propio compilador, [Tectonic](https://tectonic-typesetting.github.io/), que usa el motor **XeLaTeX**.
+- **La primera compilación necesita internet**, porque se bajan los paquetes de LaTeX que pide el documento. Después funciona sin conexión.
+- **Documentos de otros editores:** los de pdfLaTeX (lo normal en Overleaf) casi siempre funcionan igual. Los hechos para **LuaLaTeX** pueden dar muchos errores; cuando eso pasa, la app ofrece **Convertir a XeLaTeX**, que arregla lo que tiene equivalente y te indica qué reescribir a mano (el código Lua).
+- **Fuentes:** XeLaTeX busca las fuentes por su nombre entre las instaladas en tu computador. Si un documento usa `\setmainfont{…}` con una fuente que no tienes, instálala o cámbiala.
 
 ### Actualizar
 
@@ -57,6 +65,7 @@ Get the latest version from [Releases](https://github.com/printf-scarlettqrow/te
 | System | File |
 |---|---|
 | macOS with Apple silicon (M1 or newer) | `TeXseract-<version>-arm64.dmg` |
+| macOS with an Intel chip | `TeXseract-<version>-x64.dmg` (from 1.0.4) |
 | Windows 10 or 11 (64-bit) | `TeXseract-<version>-win.zip` |
 
 ### Install
@@ -66,6 +75,13 @@ Get the latest version from [Releases](https://github.com/printf-scarlettqrow/te
 **Windows:** unzip the `.zip` and open `TeXseract.exe`. If "Windows protected your PC" shows up, choose **More info** and then **Run anyway**.
 
 These warnings appear because the app is not signed yet, and only the first time.
+
+### Before you start
+
+- **You don't need to install LaTeX.** TeXseract ships its own compiler, [Tectonic](https://tectonic-typesetting.github.io/), which uses the **XeLaTeX** engine.
+- **The first compile needs internet**, to download the LaTeX packages the document asks for. After that it works offline.
+- **Documents from other editors:** pdfLaTeX documents (the usual on Overleaf) almost always work as is. Documents made for **LuaLaTeX** can show many errors; when that happens the app offers **Convert to XeLaTeX**, which fixes what has an equivalent and tells you what to rewrite by hand (Lua code).
+- **Fonts:** XeLaTeX looks fonts up by name among the ones installed on your computer. If a document uses `\setmainfont{…}` with a font you don't have, install it or change it.
 
 ### Update
 
